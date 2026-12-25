@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>원형 배지 44·58mm · 미니 상장 · 도장 레퍼런스 갤러리</title>
-<meta name="description" content="뉴랑마켓 원형 배지(44·58mm)·미니 상장·도장 기획용 레퍼런스 이미지 갤러리와 핵심 요약.">
+<title>미니 상장 · 도장 레퍼런스 갤러리</title>
+<meta name="description" content="뉴랑마켓 미니 상장·도장 기획용 레퍼런스 이미지 갤러리와 핵심 요약.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#F4F6F8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
@@ -73,7 +73,7 @@ a{color:inherit}
 .sec-head .note{font-size:12px; color:var(--ink-3)}
 
 /* 규격 */
-.spec-grid{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:14px}
+.spec-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px}
 .card{background:var(--surface); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow-card); padding:16px 18px}
 .card h4{margin:0 0 10px; font-size:14px; font-weight:800; color:var(--ink)}
 table.spec{width:100%; border-collapse:collapse; font-size:13px}
@@ -112,6 +112,7 @@ table.spec .size{font-weight:800}
 .gthumb{position:relative; display:block; width:100%; aspect-ratio:4/3; background:var(--surface-3); border:0; padding:0; overflow:hidden; cursor:zoom-in}
 .gthumb img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .25s}
 .gthumb:hover img{transform:scale(1.03)}
+.zoomhint{position:absolute; right:8px; bottom:8px; display:inline-flex; align-items:center; height:22px; padding:0 8px; border-radius:999px; background:rgba(15,20,28,.66); color:#fff; font-size:11px; font-weight:600; letter-spacing:-.01em; pointer-events:none}
 .gbody{padding:11px 13px 13px; display:flex; flex-direction:column; gap:6px; flex:1}
 .gtitle{margin:0; font-size:13.5px; font-weight:800; line-height:1.35; letter-spacing:-.01em}
 .gdesc{margin:0; font-size:12px; color:var(--ink-2); line-height:1.5; flex:1}
@@ -120,8 +121,10 @@ table.spec .size{font-weight:800}
 .pill.type{background:var(--accent-soft); color:var(--accent-strong)}
 .pill.stamp{background:var(--red-soft); color:var(--red)}
 .gsrc{font-size:11px; color:var(--ink-3); margin-top:4px; display:flex; align-items:center; justify-content:space-between; gap:8px}
-.gsrc a{color:var(--ink-3); text-decoration:underline; text-underline-offset:2px}
-.gsrc a:hover{color:var(--accent-strong)}
+.gsrc .gsrc-name{overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0}
+.gsrc-link{display:inline-flex; align-items:center; justify-content:center; flex:none; height:28px; padding:0 10px; border-radius:8px; border:1px solid var(--line-strong); background:var(--surface); color:var(--ink-2); font-size:11.5px; font-weight:700; text-decoration:none; white-space:nowrap}
+.gsrc-link:hover{border-color:var(--accent); color:var(--accent-strong); background:var(--accent-soft)}
+.gsrc-miss{flex:none; font-size:11px; color:var(--ink-3); white-space:nowrap}
 .empty{padding:34px; text-align:center; color:var(--ink-3); font-size:13px; border:1px dashed var(--line-strong); border-radius:14px}
 
 footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font-size:12px; color:var(--ink-3); line-height:1.6}
@@ -134,6 +137,7 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
 .lb-body{padding:14px 18px 16px; display:flex; flex-direction:column; gap:6px}
 .lb-body h4{margin:0; font-size:16px; font-weight:800}
 .lb-body p{margin:0; font-size:13px; color:var(--ink-2)}
+.lb-body .gsrc{margin-top:2px; font-size:12px}
 .lb-close{position:fixed; right:22px; top:18px; width:40px; height:40px; border-radius:50%; border:0; background:var(--surface); color:var(--ink); font-size:20px; line-height:1; display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow-lg)}
 .lb-nav{display:flex; justify-content:space-between; gap:8px; margin-top:4px}
 
@@ -151,6 +155,10 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
   .gdesc{display:none}
   .fcount{margin-left:0; width:100%}
   .top-act .ghost{display:none}
+  .gsrc{flex-direction:column; align-items:stretch; gap:5px}
+  .gsrc-link{width:100%; height:30px}
+  .gsrc-miss{text-align:center}
+  .zoomhint{right:6px; bottom:6px; height:20px; padding:0 7px; font-size:10px}
 }
 </style>
 </head>
@@ -158,7 +166,7 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
 <header class="top">
   <div class="top-in">
     <div class="brand">
-      <h1>원형 배지 44·58mm · 미니 상장 · 도장 레퍼런스</h1>
+      <h1>미니 상장 · 도장 레퍼런스</h1>
       <p>뉴랑마켓 기획용 이미지 갤러리 — 제미나이·뮤즈 조사(2026-12-19) + 상품 페이지 이미지</p>
     </div>
     <div class="top-act">
@@ -175,72 +183,44 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
   <section class="hero">
     <div>
       <h2>링크가 아니라, 실제로 보이는 레퍼런스</h2>
-      <p>원형 배지(44·58mm)·미니 상장·도장 레퍼런스 이미지를 직접 내려받아(WebP) 한 화면에서 비교한다. 깨지는 링크는 제외했고, 각 카드에서 원본 출처로 바로 이동할 수 있다.</p>
+      <p>미니 상장·도장 레퍼런스 이미지를 직접 내려받아(WebP) 한 화면에서 비교한다. 이미지를 누르면 크게 보고, <b>‘출처 보기 ↗’</b>를 누르면 원본 상품·사이트 페이지가 새 탭으로 바로 열린다.</p>
     </div>
     <div class="stats">
       <div class="stat"><b id="statImgs">0</b><span>레퍼런스 이미지</span></div>
-      <div class="stat"><b>44·58</b><span>배지 규격 mm</span></div>
-      <div class="stat"><b>3</b><span>유형 (배지·상장·도장)</span></div>
+      <div class="stat"><b>54×78</b><span>미니 상장 규격 mm</span></div>
+      <div class="stat"><b>2</b><span>유형 (상장·도장)</span></div>
     </div>
   </section>
 
   <!-- ── 기획 핵심 요약 ── -->
   <section class="sec" id="summary">
-    <div class="sec-head"><h3>44·58mm 원형 배지 기획 핵심 요약</h3><span class="note">출처: 제미나이·뮤즈 시장조사 (2026-12-19)</span></div>
+    <div class="sec-head"><h3>미니 상장 · 도장 기획 핵심 요약</h3><span class="note">출처: 제미나이·뮤즈 시장조사 (2026-12-19)</span></div>
     <div class="spec-grid">
       <div class="card">
-        <h4>인쇄 규격 (300dpi 기준)</h4>
-        <table class="spec">
-          <tr><th>구분</th><th class="size">44mm 배지</th><th class="size">58mm 배지</th></tr>
-          <tr><td><b>안전선</b><br><span style="color:var(--ink-3);font-size:11.5px">핵심 텍스트·얼굴·로고</span></td><td>∅38 ~ 40mm</td><td>∅50 ~ 54mm</td></tr>
-          <tr><td><b>정면 노출선</b><br><span style="color:var(--ink-3);font-size:11.5px">배지 정면에서 보이는 지름</span></td><td>∅44mm</td><td>∅58mm</td></tr>
-          <tr><td><b>재단선(작업 사이즈)</b><br><span style="color:var(--ink-3);font-size:11.5px">뒤로 접혀 들어가는 영역 포함</span></td><td>∅54mm</td><td>∅68 ~ 70mm</td></tr>
-          <tr><td><b>권장 캔버스</b></td><td>638×638px 이상</td><td>827×827px 이상</td></tr>
-          <tr><td><b>A4 1장 다면배치</b></td><td>약 12 ~ 15개</td><td>약 6 ~ 12개</td></tr>
-        </table>
-      </div>
-      <div class="card">
-        <h4>시안 툴에 반드시 넣을 것 (벤치마킹 결론)</h4>
+        <span class="tagline">미니 상장</span>
+        <h4>실물 54×78mm · 본문 9.5~12pt</h4>
         <ul class="kv">
-          <li><b>규격 전환</b> 44·58mm 전환 시 이미지 배치·비율 유지</li>
-          <li><b>3중 가이드</b> 안전선(초록 점선)·정면 완성선·재단선(빨강) + 접힘 영역 음영, 가이드 ON/OFF</li>
-          <li><b>이미지 편집</b> 업로드·확대/회전·드래그·중앙 스냅·꽉 채우기, 저해상도 경고</li>
-          <li><b>테두리 문구</b> 원형 곡선 텍스트(Rim text) + 실물 3D 광택/무광 프리뷰</li>
-          <li><b>주문 연결</b> 구매자 시안 코드 저장 → 작업자용 300dpi 인쇄 파일·A4 다면배치 PDF</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="cards3">
-      <div class="card">
-        <span class="tagline">판매 3형태</span>
-        <h4>풀 커스텀 · 세미 커스텀 · 기성</h4>
-        <ul class="kv">
-          <li><b>① 풀 커스텀</b> 사진·로고 업로드(팬덤·반려동물·동호회)</li>
-          <li><b>② 세미 커스텀</b> 템플릿 문구만 교체 — 이름표·현관문 안내 자석·스태프 명찰</li>
-          <li><b>③ 기성 디자인</b> 레트로 밈·일러스트·지역 굿즈 세트</li>
-          <li><b>업셀</b> 핀+자석+거울 번들, 무광 +300원 / 홀로그램 +500원</li>
-        </ul>
-      </div>
-      <div class="card">
-        <span class="tagline">지역별 포인트</span>
-        <h4>동아시아 · 서구권 · 신흥국</h4>
-        <div class="region-list">
-          <div><b>한국·일본</b> — 58mm 이타백 팬덤 표준, 로제트·보호커버 번들, 홀로그램/글리터 코팅, 반려동물·아기 자석</div>
-          <div><b>미국·유럽</b> — 자기표현 문구(44mm), 웨딩·파티 답례품, 인디밴드·페스티벌 굿즈</div>
-          <div><b>신흥국</b> — 필리핀 ‘파살루봉’ 병따개+자석 58mm 기념품, 중남미 축구·축제·종교 대량 핀, 인도 웨딩·학교 명찰형 배지</div>
-        </div>
-      </div>
-      <div class="card">
-        <span class="tagline">미니 상장 · 도장</span>
-        <h4>실물 54×78mm · 굵은 획 직인</h4>
-        <ul class="kv">
-          <li><b>미니 상장</b> 54×78mm(153.07×221.1pt), 본문 9.5~12pt·한 줄 11~12자·4~5줄, 템플릿 2종(일반/이미지 중심), 금색 ‘상’ 배지·도장·배경 로고</li>
-          <li><b>도장</b> 굵고 둥근 획, 자동 격자(2×2·2×3·3×2·3×3), 지글거리는 테두리·인주 알갱이 질감, 투명 PNG·SVG</li>
+          <li><b>실물 규격</b> 54×78mm(153.07×221.1pt) 비율 고정, 실물 크기 보기 버튼 병행</li>
+          <li><b>본문</b> 9.5~12pt · 한 줄 11~12자 · 4~5줄, 글자 수 초과 경고</li>
+          <li><b>템플릿 2종</b> 일반(제목·수상자명·본문·날짜·수여 기관) / 이미지 중심(본문 없이 사진·일러스트)</li>
+          <li><b>요소</b> 금색 ‘상’ 배지·도장·배경 로고(투명도 조절), 상장번호 ON/OFF</li>
           <li><b>실물 크기</b> 15mm 이하에서 글자 뭉갬 확인 필수</li>
         </ul>
         <div class="studio-links">
           <a href="https://newrangx.github.io/mini-cert-studio/" target="_blank" rel="noopener">🏅 미니 상장 시안 생성기</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tagline">도장</span>
+        <h4>굵은 획 직인 · 자동 격자</h4>
+        <ul class="kv">
+          <li><b>획</b> 굵고 둥근 획(둥글형)과 각진 획 2종</li>
+          <li><b>자동 격자</b> 2×2·2×3·3×2·3×3 — 입력 글자 수에 맞춰 배치</li>
+          <li><b>질감</b> 지글거리는 테두리·인주 알갱이 번짐·농도 차이 옵션</li>
+          <li><b>출력</b> 투명 PNG·SVG, 획 굵기 하한 유지</li>
+          <li><b>실물 크기</b> 15mm 이하에서 글자 뭉갬 확인 필수</li>
+        </ul>
+        <div class="studio-links">
           <a href="https://newrangx.github.io/stamp-studio/" target="_blank" rel="noopener">🔴 도장 만들기</a>
         </div>
       </div>
@@ -249,11 +229,10 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
 
   <!-- ── 갤러리 ── -->
   <section class="sec" id="gallery">
-    <div class="sec-head"><h3>레퍼런스 이미지 갤러리</h3><span class="note">이미지를 누르면 크게 봅니다</span></div>
+    <div class="sec-head"><h3>레퍼런스 이미지 갤러리</h3><span class="note">이미지를 누르면 크게 봅니다 · ‘출처 보기 ↗’는 원본 페이지를 새 탭으로 엽니다</span></div>
     <div class="filters">
       <div class="frow" data-f="type"><span class="fl">유형</span>
         <button class="chip on" data-v="all">전체</button>
-        <button class="chip" data-v="badge">원형 배지</button>
         <button class="chip" data-v="cert">미니 상장·어워드</button>
         <button class="chip" data-v="stamp">도장</button>
       </div>
@@ -275,8 +254,8 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
   </section>
 
   <footer>
-    출처: <b>downloads/muse_badge.md</b>, <b>downloads/muse_minicert.md</b>, <b>downloads/gemini_badge.md</b> 수록 이미지 URL + 레드프린팅·퍼블로그·PureButtons·이달템·stampng 상품 페이지 이미지. <br>
-    깨진 링크(404·HTML 응답) 7건은 제외했고, 모든 이미지는 내려받아 WebP로 로컬 저장했다. 상품 이미지 저작권은 각 판매처에 있다 (기획 참고용·비공개 인덱스).
+    출처: <b>downloads/muse_minicert.md</b> 수록 이미지 URL + 프레미아·마음드림상패·아이클립아트·School Badges UK·이달템·stampng의 상품·사이트 페이지 이미지. <br>
+    모든 이미지는 내려받아 WebP로 로컬 저장했고, 카드의 ‘출처 보기 ↗’는 원본 상품·사이트 페이지를 새 탭으로 연다. 원본 페이지를 확인하지 못한 6건은 ‘원본 페이지 미확인’으로 표시했다. 상품 이미지 저작권은 각 판매처에 있다 (기획 참고용·비공개 인덱스).
   </footer>
 </main>
 
@@ -287,7 +266,7 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
     <div class="lb-body">
       <h4 id="lbTitle"></h4>
       <p id="lbDesc"></p>
-      <div class="gsrc"><span id="lbSrc"></span><a id="lbLink" href="#" target="_blank" rel="noopener">원본 이미지 보기</a></div>
+      <div class="gsrc"><span id="lbSrc" class="gsrc-name"></span><a id="lbLink" href="#" target="_blank" rel="noopener">출처 보기 ↗</a><span id="lbNoLink" hidden>원본 페이지 미확인</span></div>
       <div class="lb-nav">
         <button class="ghost" id="lbPrev" type="button">← 이전</button>
         <button class="ghost" id="lbNext" type="button">다음 →</button>
@@ -297,44 +276,33 @@ footer{margin-top:34px; padding-top:16px; border-top:1px solid var(--line); font
 </div>
 
 <script>
+// 삭제된 유형(12건)은 2026-12-25 사용자 요청으로 데이터·필터·요약에서 모두 제거했다.
+// 남은 레퍼런스의 link는 반드시 원본 상품·사이트 '페이지' URL만 넣는다(이미지 직링크 금지).
+// 원본 페이지를 확인하지 못한 항목은 link:null → 카드에 '원본 페이지 미확인' 표시.
 const ITEMS = [
-  // ─────────── 원형 배지 · 미니 상장(어워드) — 뮤즈 배지 조사 URL ───────────
-  { img:'badge_01', title:"‘Well done!’ 별 어워드 카드", desc:"별 모양 메달과 ‘Well done!’ 문구가 들어간 칭찬용 미니 상장 카드. 어린이·교사 칭찬 시장의 카드형 상장 사례.", type:'cert', region:'global', form:'ready', src:'Etsy (etsystatic)', link:'https://i.etsystatic.com/13705288/r/il/b1acfd/4799205629/il_680x540.4799205629_q6h5.jpg' },
-  { img:'badge_02', title:"교실 보상 배지 카드 4종 — Star of the Week", desc:"교사 칭찬·주간 보상용 카드형 배지. 이름·날짜 기입란과 캐릭터 일러스트가 들어간 상장형 구성.", type:'cert', region:'global', form:'ready', src:'Distributor Central', link:'https://s3.distributorcentral.com/uploads/C/7/C7A764A8E905A7C9785D77215B5D39ED.jpg' },
-  { img:'badge_03', title:"체조 어워드 자석 메달 — ‘Well Done’", desc:"Gymnastics Award 수료식용 자석 메달·수료증. 냉장고에 붙이는 학교 행사·수료 기념 선물형 상장.", type:'cert', region:'global', form:'custom', src:'School Badges UK', link:'https://www.schoolbadgesuk.co.uk/cdn/shop/collections/SBUK401-1_Gradution_-_Your_Logo_Group.jpg' },
-  { img:'badge_05', title:"컬러풀 원형 핀버튼 모음 — 브랜드·슬로건", desc:"Sweet’s, Star Wars 등 위트 있는 원형 버튼 배지. 브랜드 로고·팬덤 문구를 원형에 담은 기성 사례.", type:'badge', region:'global', form:'ready', src:'Etsy (etsystatic)', link:'https://i.etsystatic.com/22696029/r/il/13981b/2794411522/il_1588xN.2794411522_nk0h.jpg' },
-  { img:'badge_06', title:"영국 초등학교 단체 핀버튼 4종", desc:"Brighton 초등학교 사례. 노란 바탕 위 4종 세트로 촬영한 단체 배지 구성.", type:'badge', region:'global', form:'custom', src:'Thirst Creative', link:'https://assets.thirstcreative.com.au/case-studies/brighton-primary-school/10-brighton-primary-school-badges.jpg' },
-  { img:'badge_07', title:"‘CUSTOM your design’ 커스텀 버튼 배지", desc:"고객 디자인을 그대로 넣는 커스텀 핀버튼 세트. 업로드→제작 판매 흐름의 대표 상품 이미지.", type:'badge', region:'global', form:'custom', src:'Etsy (etsystatic)', link:'https://i.etsystatic.com/62324464/r/il/7d364d/8298175970/il_1588xN.8298175970_r9ba.jpg' },
-  { img:'badge_08', title:"슬로건·자기표현 버튼 배지 팩", desc:"Punk isn’t dead, manga 등 자기표현 문구 중심 버튼 배지. 작은 사이즈 텍스트형 미니멀 사례.", type:'badge', region:'global', form:'ready', src:'Zap Creatives', link:'https://zapcreatives.com/cdn/shop/articles/Zap-Creatives_8466.jpg' },
-  { img:'badge_09', title:"원형 버튼 배지 목업 — 자석·핀 혼합", desc:"캐릭터·커스텀 버튼과 자석 버튼을 한 컷에. 실물 입체감 표현 목업 참고.", type:'badge', region:'global', form:'ready', src:'Squarespace CDN (Button Badge Mockup)', link:'https://images.squarespace-cdn.com/content/v1/626b5e07496e6707a6b22b2a/1659522042233-M3HXM6A9YLJPXQ05SK6G/Button+Badge+Mockup.jpg' },
-  { img:'badge_10', title:"국내 아동 포상·기관 엠블럼 원형 배지", desc:"국내 쇼핑몰(mygguna)의 아동 포상·기관 로고용 원형 배지 모음. 엠블럼형 디자인 참고.", type:'badge', region:'kr', form:'ready', src:'mygguna', link:'https://mygguna.com/web/product/extra/small/202008/dadf310f2bf86306d5dbdd6f854ba48f.jpg' },
-  { img:'badge_11', title:"국내 캐릭터·대학 엠블럼 배지", desc:"시나모롤 등 캐릭터와 대학 엠블럼을 섞은 국내 위탁 제작 사례. 작은 사이즈에서도 표가 또렷하다.", type:'badge', region:'kr', form:'custom', src:'Etsy (etsystatic)', link:'https://i.etsystatic.com/23572055/c/2266/1801/77/348/il/97f9ad/3714143515/il_800x800.3714143515_g3v0.jpg' },
-  { img:'badge_12', title:"국내 대학·동아리 원형 배지 (화백굿즈)", desc:"고려대·연세대·동국대 등 과잠용 배지. 국내 소량·다품종 제작 사례.", type:'badge', region:'kr', form:'custom', src:'화백굿즈', link:'https://www.hwabackgoods.com/upload/product/bimg3/MMAY0000168b_1.jpg' },
-  { img:'cert_12', title:"캐릭터·관광 기념 자석 배지", desc:"네이버 쇼핑 상품 이미지. 캐릭터·랜드마크 자석 배지 세트 (기념품형).", type:'badge', region:'kr', form:'ready', src:'네이버 쇼핑', link:'https://shopping-phinf.pstatic.net/main_8228541/82285415557.jpg' },
-
-  // ─────────── 상품 페이지에서 추가 확보 ───────────
-  { img:'x_redprint', title:"레드프린팅 핀버튼·거울버튼 사례", desc:"파스텔 캐릭터 굿즈를 핀버튼·거울버튼으로. 이미지만 올리면 칼선에 맞춰 자동 배치되는 초간편 주문 업로더.", type:'badge', region:'kr', form:'tool', src:'레드프린팅', link:'https://www.redprinting.co.kr/ko/landing/promotional-items/button-badges' },
-  { img:'x_purebuttons', title:"PureButtons 2.25인치(58mm) 제작 사례", desc:"미국 PureButtons의 58mm 커스텀 버튼. 원형 테두리 문구·곡선 텍스트·앞뒤 프루프 등 커스터마이저 참고.", type:'badge', region:'global', form:'tool', src:'PureButtons', link:'https://www.purebuttons.com/product/225-custom-buttons' },
-  { img:'x_publog', title:"퍼블로그 포토버튼 3종 (원형·삼각·사각)", desc:"포토버튼(핀·자석·거울)을 원형 33·45·58·75mm, 사각 56mm, 삼각 65mm까지. 국내 셀프 주문 옵션 참고.", type:'badge', region:'kr', form:'tool', src:'퍼블로그', link:'https://www.publog.co.kr/service/product/detail.asp?btype=ptbt' },
+  // ─────────── 미니 상장·어워드 — 뮤즈 배지(어워드) 조사 URL ───────────
+  { img:'badge_01', title:"‘Well done!’ 별 어워드 카드", desc:"별 모양 메달과 ‘Well done!’ 문구가 들어간 칭찬용 미니 상장 카드. 어린이·교사 칭찬 시장의 카드형 상장 사례.", type:'cert', region:'global', form:'ready', src:'Etsy', link:null },
+  { img:'badge_02', title:"교실 보상 배지 카드 4종 — Star of the Week", desc:"교사 칭찬·주간 보상용 카드형 배지. 이름·날짜 기입란과 캐릭터 일러스트가 들어간 상장형 구성.", type:'cert', region:'global', form:'ready', src:'Distributor Central', link:null },
+  { img:'badge_03', title:"체조 어워드 자석 메달 — ‘Well Done’", desc:"Gymnastics Award 수료식용 자석 메달·수료증. 냉장고에 붙이는 학교 행사·수료 기념 선물형 상장.", type:'cert', region:'global', form:'custom', src:'School Badges UK', link:'https://www.schoolbadgesuk.co.uk/collections/certificates' },
 
   // ─────────── 미니 상장·상장 테두리 — 뮤즈 미니상장 조사 URL ───────────
-  { img:'cert_05', title:"액자형 감사패 시안 — 상장문·사진·직인", desc:"감사패 문구와 수여자 사진, 직인이 들어간 액자형 감사패 상품 이미지.", type:'cert', region:'kr', form:'custom', src:'프리미어 (premiar.co.kr)', link:'https://premiar.co.kr/web/product/extra/big/202605/2079720c4f57517a8bed9961ba833670.jpg' },
-  { img:'cert_06', title:"금테 상장 테두리 용지", desc:"네 모서리 장식이 있는 금테 프레임. 안쪽 문구·직인만 얹는 기성 상장지.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:'https://img.hanmesoft.com/7star/_g/x/36/36176036.jpg' },
-  { img:'cert_07', title:"고급 금박 모서리 상장 테두리", desc:"상단 모서리에 화려한 금박 문양이 들어간 빈 상장 테두리.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:'https://img.hanmesoft.com/7star/_g/x/53/37770353.jpg' },
-  { img:'cert_08', title:"용 문양 금박 테두리", desc:"좌우 상단 용 장식 금박 프레임. 전통 감사패·상장 스타일.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:'https://img.hanmesoft.com/7star/_g/x/9/36176409.jpg' },
-  { img:'cert_09', title:"심플 스크롤 코너 상장 테두리", desc:"얇은 금선과 말린 모서리 장식. 미니 상장 샘플 테두리와 같은 계열의 기본 프레임.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:'https://img.hanmesoft.com/7star/_g/x/25/37961725.jpg' },
-  { img:'cert_10', title:"꽃 테두리 감사패 시안 (아이클립아트)", desc:"코너 꽃 일러스트와 감사패 문구 구성. 문구 교체형 시안.", type:'cert', region:'kr', form:'custom', src:'아이클립아트', link:'https://thumb11.iclickart.co.kr/Thumb11/1420000/1412001.jpg' },
-  { img:'cert_11', title:"나무 액자 감사패 — 금박 가죽지", desc:"금박 문양 액자에 감사패 문구와 직인을 넣은 기관 수여용 감사패.", type:'cert', region:'kr', form:'custom', src:'bori774', link:'https://bori774.godohosting.com//goods/23/11/32/383-4.jpg' },
+  { img:'cert_05', title:"액자형 감사패 시안 — 상장문·사진·직인", desc:"감사패 문구와 수여자 사진, 직인이 들어간 액자형 감사패 상품 이미지 (프레미아 ‘AC913 상장 포토월’).", type:'cert', region:'kr', form:'custom', src:'프레미아', link:'https://premiar.co.kr/product/ac913-%EC%83%81%EC%9E%A5-%ED%8F%AC%ED%86%A0%EC%9B%94/1730/' },
+  { img:'cert_06', title:"금테 상장 테두리 용지", desc:"네 모서리 장식이 있는 금테 프레임. 안쪽 문구·직인만 얹는 기성 상장지.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:null },
+  { img:'cert_07', title:"고급 금박 모서리 상장 테두리", desc:"상단 모서리에 화려한 금박 문양이 들어간 빈 상장 테두리.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:null },
+  { img:'cert_08', title:"용 문양 금박 테두리", desc:"좌우 상단 용 장식 금박 프레임. 전통 감사패·상장 스타일.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:null },
+  { img:'cert_09', title:"심플 스크롤 코너 상장 테두리", desc:"얇은 금선과 말린 모서리 장식. 미니 상장 샘플 테두리와 같은 계열의 기본 프레임.", type:'cert', region:'kr', form:'ready', src:'한메소프트', link:null },
+  { img:'cert_10', title:"꽃 테두리 감사패 시안 (아이클립아트)", desc:"코너 꽃 일러스트와 감사패 문구 구성. 문구 교체형 시안.", type:'cert', region:'kr', form:'custom', src:'아이클립아트', link:'https://www.iclickart.co.kr/image/1412001/style/46927/start/1' },
+  { img:'cert_11', title:"나무 액자 감사패 — 금박 가죽지", desc:"금박 문양 액자에 감사패 문구와 직인을 넣은 기관 수여용 감사패 (마음드림상패 ‘큐빅 골드 상패’).", type:'cert', region:'kr', form:'custom', src:'마음드림상패', link:'https://dreamsp.co.kr/goods/goods_view.php?goodsNo=1000000889' },
 
   // ─────────── 도장 ───────────
-  { img:'x_edaltem', title:"이달템 주문제작 자동스탬프 3종", desc:"52·40·30mm 직사각 맞춤도장. 이름·로고·문구를 그대로 스탬프로 만드는 커스텀 도장 상품.", type:'stamp', region:'kr', form:'custom', src:'이달템', link:'https://edaltem.com/product/직사각-주문제작-도장/33/' },
+  { img:'x_edaltem', title:"이달템 주문제작 자동스탬프 3종", desc:"52·40·30mm 직사각 맞춤도장. 이름·로고·문구를 그대로 스탬프로 만드는 커스텀 도장 상품.", type:'stamp', region:'kr', form:'custom', src:'이달템', link:'https://edaltem.com/product/%EC%A7%81%EC%82%AC%EA%B0%81-%EC%A3%BC%EB%AC%B8%EC%A0%9C%EC%9E%91-%EB%8F%84%EC%9E%A5/33/' },
   { img:'x_stampng_rounded_square', title:"도장 모양 참고 — 둥근 사각", desc:"무료 도장 이미지 제작소 stampng.com의 모양 4종 중 둥근 사각형 예시. 제작 UI 흐름·모양 선택 참고.", type:'stamp', region:'kr', form:'tool', src:'stampng.com', link:'https://stampng.com/' },
   { img:'x_stampng_square', title:"도장 모양 참고 — 사각", desc:"stampng.com 사각형 예시. 반듯한 직인 형태.", type:'stamp', region:'kr', form:'tool', src:'stampng.com', link:'https://stampng.com/' },
   { img:'x_stampng_circle', title:"도장 모양 참고 — 원형", desc:"stampng.com 원형 예시. 정석적인 전자서명·직인 기본형.", type:'stamp', region:'kr', form:'tool', src:'stampng.com', link:'https://stampng.com/' },
   { img:'x_stampng_ellipse', title:"도장 모양 참고 — 타원형", desc:"stampng.com 타원형 예시. 이름이 세로로 흐르는 형태.", type:'stamp', region:'kr', form:'tool', src:'stampng.com', link:'https://stampng.com/' },
 ];
 
-const TYPE_LABEL = { badge:'원형 배지', cert:'미니 상장·어워드', stamp:'도장' };
+const TYPE_LABEL = { cert:'미니 상장·어워드', stamp:'도장' };
 const FORM_LABEL = { ready:'기성 디자인', custom:'문구·인쇄 커스텀', tool:'셀프 시안툴·인쇄몰' };
 const REGION_LABEL = { kr:'국내', global:'해외' };
 
@@ -345,15 +313,22 @@ let visible = [];
 
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
+function srcHtml(it){
+  return it.link
+    ? `<a class="gsrc-link" href="${esc(it.link)}" target="_blank" rel="noopener" aria-label="${esc(it.title)} 원본 페이지 새 탭으로 열기">출처 보기 ↗</a>`
+    : `<span class="gsrc-miss" title="원본 상품·사이트 페이지를 찾지 못했습니다">원본 페이지 미확인</span>`;
+}
+
 function render(){
   visible = ITEMS.filter(it =>
     (filter.type === 'all' || it.type === filter.type) &&
     (filter.region === 'all' || it.region === filter.region) &&
     (filter.form === 'all' || it.form === filter.form));
   grid.innerHTML = visible.map((it, i) => `
-    <article class="gcard">
+    <article class="gcard" data-img="${esc(it.img)}">
       <button class="gthumb" type="button" data-idx="${i}" aria-label="${esc(it.title)} 크게 보기">
         <img src="assets/img/${it.img}.webp" alt="${esc(it.title)}" loading="lazy" decoding="async">
+        <span class="zoomhint" aria-hidden="true">🔍 크게 보기</span>
       </button>
       <div class="gbody">
         <h4 class="gtitle">${esc(it.title)}</h4>
@@ -363,7 +338,7 @@ function render(){
           <span class="pill">${REGION_LABEL[it.region]}</span>
           <span class="pill">${FORM_LABEL[it.form]}</span>
         </div>
-        <div class="gsrc"><span>${esc(it.src)}</span><a href="${esc(it.link)}" target="_blank" rel="noopener">출처 ↗</a></div>
+        <div class="gsrc"><span class="gsrc-name">${esc(it.src)}</span>${srcHtml(it)}</div>
       </div>
     </article>`).join('');
   emptyEl.hidden = visible.length !== 0;
@@ -392,7 +367,10 @@ function openLb(i){
   document.getElementById('lbTitle').textContent = it.title;
   document.getElementById('lbDesc').textContent = it.desc;
   document.getElementById('lbSrc').textContent = `${it.src} · ${TYPE_LABEL[it.type]} · ${REGION_LABEL[it.region]} · ${FORM_LABEL[it.form]}`;
-  document.getElementById('lbLink').href = it.link;
+  const linkEl = document.getElementById('lbLink');
+  const missEl = document.getElementById('lbNoLink');
+  if (it.link) { linkEl.href = it.link; linkEl.hidden = false; missEl.hidden = true; }
+  else { linkEl.removeAttribute('href'); linkEl.hidden = true; missEl.hidden = false; }
   lb.hidden = false;
   document.body.style.overflow = 'hidden';
 }
